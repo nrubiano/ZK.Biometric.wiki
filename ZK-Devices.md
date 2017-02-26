@@ -5,6 +5,6 @@ In this section we are going to explain which functions of the Standalone SDK we
 **Download Fingerprints**
 
 - axCZKEM1.GetAllUserInfo
-- axCZKEM1.GetUserTmpExStr
+- axCZKEM1.GetUserTmpExStr (Fingerprint Version 10)
 
 
